@@ -15,84 +15,80 @@
 <a href="https://chat.whatsapp.com/CoJiNMCP2N8BFVOgrWt8xj"><img src="https://img.shields.io/badge/Join%20WhatsApp%20Group-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
 <a href="https://dashboard.render.com/select-repo?type=web"><img src="https://img.shields.io/badge/Deploy%20To%20Render-000000?style=for-the-badge&logo=render&logoColor=white" /></a>
 
-<div align="center">🚀 CYBER NEXUS AI
 
-NEXT-GENERATION WHATSAPP AUTOMATION
+<div align="center">
 
-Powerful • Reliable • Customizable
+# 🚀 CYBER NEXUS AI
 
-""GitHub" (https://img.shields.io/badge/GITHUB-CYBER%20NEXUS-black?style=for-the-badge&logo=github)" (https://github.com/cybernexus-ai/cyber-nexus-Ai)
+### WhatsApp Bot Automation Platform
 
-""Fork" (https://img.shields.io/badge/FORK-REPOSITORY-black?style=for-the-badge&logo=github)" (https://github.com/cybernexus-ai/cyber-nexus-Ai/fork)
-""Download" (https://img.shields.io/badge/DOWNLOAD-ZIP-28a745?style=for-the-badge&logo=github)" (https://github.com/cybernexus-ai/cyber-nexus-Ai/archive/refs/heads/main.zip)
+[![GitHub](https://img.shields.io/badge/GITHUB-REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/cybernexus-ai/cyber-nexus-Ai)
 
-</div>---
+[![Fork](https://img.shields.io/badge/FORK-REPOSITORY-24292f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/cybernexus-ai/cyber-nexus-Ai/fork)
 
-🌐 DEPLOYMENT OPTIONS
+[![Download](https://img.shields.io/badge/DOWNLOAD-ZIP-28a745?style=for-the-badge&logo=github&logoColor=white)](https://github.com/cybernexus-ai/cyber-nexus-Ai/archive/refs/heads/main.zip)
 
-<div align="center">Choose Your Preferred Hosting Platform
-
-""Deploy to Heroku" (https://img.shields.io/badge/DEPLOY%20TO-HEROKU-7952B3?style=for-the-badge&logo=heroku&logoColor=white)" (https://dashboard.heroku.com/new)
-
-""Deploy to Railway" (https://img.shields.io/badge/DEPLOY%20TO-RAILWAY-black?style=for-the-badge&logo=railway&logoColor=white)" (https://railway.com/new)
-
-""Deploy to Render" (https://img.shields.io/badge/DEPLOY%20TO-RENDER-0096FF?style=for-the-badge&logo=render&logoColor=white)" (https://dashboard.render.com/)
-
-""Deploy to Koyeb" (https://img.shields.io/badge/DEPLOY%20TO-KOYEB-6554D1?style=for-the-badge)" (https://app.koyeb.com/)
-
-""CypherXHost" (https://img.shields.io/badge/HOSTING-CYPHERXHOST-0088FF?style=for-the-badge)" (#)
-
-""JuneHosting" (https://img.shields.io/badge/HOSTING-JUNEHOSTING-111111?style=for-the-badge)" (#)
-
-</div>---
-
-⚡ QUICK ACTIONS
-
-- 🍴 Fork Repository: Create your own copy of Cyber Nexus AI.
-- 📦 Download ZIP: Download the complete source code.
-- 💻 Customize: Add your own commands and features.
+</div>
 
 ---
 
-🛠️ BOT FEATURES
+## ⚡ QUICK ACTIONS
+
+| Action | Link |
+|---|---|
+| Fork Repository | [![Fork](https://img.shields.io/badge/FORK_REPO-181717?style=for-the-badge&logo=github)](https://github.com/cybernexus-ai/cyber-nexus-Ai/fork) |
+| Download ZIP | [![Download](https://img.shields.io/badge/DOWNLOAD-28a745?style=for-the-badge&logo=github)](https://github.com/cybernexus-ai/cyber-nexus-Ai/archive/refs/heads/main.zip) |
+
+---
+
+## 🌐 DEPLOYMENT OPTIONS
+
+| Platform | Deployment Button |
+|---|---|
+| Heroku | [![Heroku](https://img.shields.io/badge/HEROKU-7952B3?style=for-the-badge&logo=heroku&logoColor=white)](https://dashboard.heroku.com/new) |
+| Railway | [![Railway](https://img.shields.io/badge/RAILWAY-000000?style=for-the-badge&logo=railway&logoColor=white)](https://railway.com/new) |
+| Render | [![Render](https://img.shields.io/badge/RENDER-0096FF?style=for-the-badge&logo=render&logoColor=white)](https://dashboard.render.com/) |
+| Koyeb | [![Koyeb](https://img.shields.io/badge/KOYEB-6554D1?style=for-the-badge&logo=koyeb&logoColor=white)](https://app.koyeb.com/) |
+| CypherXHost | [![CypherX](https://img.shields.io/badge/CYPHERXHOST-0088FF?style=for-the-badge&logo=serverfault&logoColor=white)](#) |
+| JuneHosting | [![JuneHosting](https://img.shields.io/badge/JUNEHOSTING-111111?style=for-the-badge&logo=linux&logoColor=white)](#) |
+
+---
+
+## 🛠️ BOT FEATURES
 
 - WhatsApp automation
-- Command management
-- Customizable settings
-- Expandable command system
+- Custom commands
+- Bot configuration
+- Expandable features
 - Easy deployment structure
 
 ---
 
-🚀 GETTING STARTED
+## 🚀 GETTING STARTED
 
 1. Fork this repository.
-2. Download or clone the source code.
-3. Install the required dependencies.
-4. Configure your environment variables.
-5. Select a supported hosting platform.
-6. Deploy and configure your bot.
+2. Download the source code.
+3. Install required dependencies.
+4. Configure environment variables.
+5. Select your hosting platform.
+6. Deploy your bot.
 
 ---
 
-🔐 SECURITY NOTICE
+## 🔐 SECURITY
 
-- Keep your session credentials private.
-- Never publish API keys or private tokens.
-- Only use accounts and WhatsApp sessions you are authorized to manage.
+- Protect your WhatsApp session.
+- Never share private API keys.
+- Keep credentials secure.
 
 ---
 
-🤝 CONTRIBUTIONS
+<div align="center">
 
-Contributions, suggestions and improvements are welcome.
+## 💙 CYBER NEXUS AI
 
-If you improve this project, feel free to submit a pull request.
+**BUILD • DEPLOY • AUTOMATE**
 
-<div align="center">💙 POWERED BY CYBER NEXUS
-
-BUILD • DEPLOY • AUTOMATE
-
-⭐ Star this repository and support the project.
+[![GitHub Stars](https://img.shields.io/github/stars/cybernexus-ai/cyber-nexus-Ai?style=social)](https://github.com/cybernexus-ai/cyber-nexus-Ai)
 
 </div>
