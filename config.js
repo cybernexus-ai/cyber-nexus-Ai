@@ -1,8 +1,9 @@
+
 module.exports = {
   sessionName: "session",
-  pairingNumber: "254701083135",
+  pairingNumber: process.env.PAIRING_NUMBER || "",
   prefix: ".",
-  ownerNumber: "254701083135",
+  ownerNumber: process.env.OWNER_NUMBER || "",
   botName: "CYBER NEXUS MD",
   ownerName: "CYBER NEXUS"
 };
