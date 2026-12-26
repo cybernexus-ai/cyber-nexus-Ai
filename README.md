@@ -15,80 +15,85 @@
 <a href="https://chat.whatsapp.com/CoJiNMCP2N8BFVOgrWt8xj"><img src="https://img.shields.io/badge/Join%20WhatsApp%20Group-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
 <a href="https://dashboard.render.com/select-repo?type=web">
 
-
 <div align="center">
 
-# 🚀 CYBER NEXUS AI
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020024,50:005bea,100:00c6fb&height=220&section=header&text=CYBER%20NEXUS%20AI&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Advanced%20WhatsApp%20Automation&descAlignY=60&descSize=18" width="100%"/>
 
-### WhatsApp Bot Automation Platform
+<img src="https://img.shields.io/badge/WHATSAPP-AUTOMATION-25D366?style=for-the-badge&logo=whatsapp"/>
+<img src="https://img.shields.io/badge/NODE.JS-POWERED-339933?style=for-the-badge&logo=nodedotjs"/>
+<img src="https://img.shields.io/badge/CYBER-TECH-0066FF?style=for-the-badge&logo=github"/>
 
-[![GitHub](https://img.shields.io/badge/GITHUB-REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/cybernexus-ai/cyber-nexus-Ai)
+### ⚡ AUTOMATION • TECHNOLOGY • INNOVATION
 
-[![Fork](https://img.shields.io/badge/FORK-REPOSITORY-24292f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/cybernexus-ai/cyber-nexus-Ai/fork)
-
-[![Download](https://img.shields.io/badge/DOWNLOAD-ZIP-28a745?style=for-the-badge&logo=github&logoColor=white)](https://github.com/cybernexus-ai/cyber-nexus-Ai/archive/refs/heads/main.zip)
+**WELCOME TO CYBER NEXUS AI**
 
 </div>
 
 ---
 
-## ⚡ QUICK ACTIONS
+## 🌐 PROJECT OVERVIEW
 
-| Action | Link |
-|---|---|
-| Fork Repository | [![Fork](https://img.shields.io/badge/FORK_REPO-181717?style=for-the-badge&logo=github)](https://github.com/cybernexus-ai/cyber-nexus-Ai/fork) |
-| Download ZIP | [![Download](https://img.shields.io/badge/DOWNLOAD-28a745?style=for-the-badge&logo=github)](https://github.com/cybernexus-ai/cyber-nexus-Ai/archive/refs/heads/main.zip) |
+Cyber Nexus AI is a WhatsApp automation project designed to provide a customizable bot experience with pairing support, commands and cloud deployment options.
+
+## 📲 PAIRING CENTER
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/PHONE_NUMBER-PAIRING-25D366?style=for-the-badge&logo=whatsapp"/>
+
+### 📱 PHONE NUMBER PAIRING
+
+Connect your authorized WhatsApp account using the phone-number pairing feature.
+
+<img src="https://img.shields.io/badge/QR_CODE-PAIRING-128C7E?style=for-the-badge&logo=whatsapp"/>
+
+### 📷 QR CODE PAIRING
+
+Dedicated QR pairing interface — COMING SOON.
+
+</div>
 
 ---
 
-## 🌐 DEPLOYMENT OPTIONS
+## ☁️ DEPLOYMENT CENTER
 
-| Platform | Deployment Button |
-|---|---|
-| Heroku | [![Heroku](https://img.shields.io/badge/HEROKU-7952B3?style=for-the-badge&logo=heroku&logoColor=white)](https://dashboard.heroku.com/new) |
-| Railway | [![Railway](https://img.shields.io/badge/RAILWAY-000000?style=for-the-badge&logo=railway&logoColor=white)](https://railway.com/new) |
-| Render | [![Render](https://img.shields.io/badge/RENDER-0096FF?style=for-the-badge&logo=render&logoColor=white)](https://dashboard.render.com/) |
-| Koyeb | [![Koyeb](https://img.shields.io/badge/KOYEB-6554D1?style=for-the-badge&logo=koyeb&logoColor=white)](https://app.koyeb.com/) |
-| Cyber Nexus Hosting | [![Cyber Nexus Hosting](https://img.shields.io/badge/CYBER_NEXUS-HOSTING-007BFF?style=for-the-badge&logo=serverfault&logoColor=white)](#) |
+<div align="center">
+
+<img src="https://img.shields.io/badge/HEROKU-DEPLOY-430098?style=for-the-badge&logo=heroku"/>
+<img src="https://img.shields.io/badge/RAILWAY-DEPLOY-000000?style=for-the-badge&logo=railway"/>
+<img src="https://img.shields.io/badge/RENDER-DEPLOY-46E3B7?style=for-the-badge&logo=render"/>
+<img src="https://img.shields.io/badge/KOYEB-DEPLOY-121212?style=for-the-badge&logo=koyeb"/>
+<img src="https://img.shields.io/badge/CYBER_NEXUS-HOSTING-0066FF?style=for-the-badge&logo=serverless"/>
+
+</div>
 
 ---
 
-## 🛠️ BOT FEATURES
+## 🤖 BOT COMMANDS
 
-- WhatsApp automation
+| COMMAND | DESCRIPTION |
+|:---:|:---|
+| `.ping` | Check bot response |
+| `.menu` | Display bot commands |
+| `.alive` | Check bot status |
+| `.owner` | Owner information |
+
+## ⚙️ FEATURES
+
+- WhatsApp multi-device connection
+- Phone-number pairing support
+- Automatic reconnection
+- Express web server
 - Custom commands
-- Bot configuration
-- Expandable features
-- Easy deployment structure
+- Owner configuration
+- Session authentication
+- Cloud deployment support
 
 ---
 
-## 🚀 GETTING STARTED
+## 🛠️ INSTALLATION
 
-1. Fork this repository.
-2. Download the source code.
-3. Install required dependencies.
-4. Configure environment variables.
-5. Select your hosting platform.
-6. Deploy your bot.
+### 1. CLONE REPOSITORY
 
----
-
-## 🔐 SECURITY
-
-- Protect your WhatsApp session.
-- Never share private API keys.
-- Keep credentials secure.
-
----
-
-<div align="center">
-
-## 💙 CYBER NEXUS AI
-
-**BUILD • DEPLOY • AUTOMATE**
-
-[![GitHub Stars](https://img.shields.io/github/stars/cybernexus-ai/cyber-nexus-Ai?style=social)](https://github.com/cybernexus-ai/cyber-nexus-Ai)
-
-</div>
-
+```bash
+git clone https://github.com/cybernexus-ai/cyber-nexus-Ai.git
