@@ -13,7 +13,7 @@
 
 <a href="https://whatsapp.com/channel/0029Vb8k0kx9mrGjwW3ePq1l"><img src="https://img.shields.io/badge/Join%20WhatsApp%20Channel-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
 <a href="https://chat.whatsapp.com/CoJiNMCP2N8BFVOgrWt8xj"><img src="https://img.shields.io/badge/Join%20WhatsApp%20Group-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
-<a href="https://dashboard.render.com/select-repo?type=web"><img src="https://img.shields.io/badge/Deploy%20To%20Render-000000?style=for-the-badge&logo=render&logoColor=white" /></a>
+<a href="https://dashboard.render.com/select-repo?type=web"><img 
 
 
 <div align="center">
@@ -49,8 +49,7 @@
 | Railway | [![Railway](https://img.shields.io/badge/RAILWAY-000000?style=for-the-badge&logo=railway&logoColor=white)](https://railway.com/new) |
 | Render | [![Render](https://img.shields.io/badge/RENDER-0096FF?style=for-the-badge&logo=render&logoColor=white)](https://dashboard.render.com/) |
 | Koyeb | [![Koyeb](https://img.shields.io/badge/KOYEB-6554D1?style=for-the-badge&logo=koyeb&logoColor=white)](https://app.koyeb.com/) |
-| CypherXHost | [![CypherX](https://img.shields.io/badge/CYPHERXHOST-0088FF?style=for-the-badge&logo=serverfault&logoColor=white)](#) |
-| JuneHosting | [![JuneHosting](https://img.shields.io/badge/JUNEHOSTING-111111?style=for-the-badge&logo=linux&logoColor=white)](#) |
+| Cyber Nexus Hosting | [![Cyber Nexus Hosting](https://img.shields.io/badge/CYBER_NEXUS-HOSTING-007BFF?style=for-the-badge&logo=serverfault&logoColor=white)](#) |
 
 ---
 
@@ -92,3 +91,4 @@
 [![GitHub Stars](https://img.shields.io/github/stars/cybernexus-ai/cyber-nexus-Ai?style=social)](https://github.com/cybernexus-ai/cyber-nexus-Ai)
 
 </div>
+
