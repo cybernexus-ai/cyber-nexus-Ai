@@ -15,76 +15,84 @@
 <a href="https://chat.whatsapp.com/CoJiNMCP2N8BFVOgrWt8xj"><img src="https://img.shields.io/badge/Join%20WhatsApp%20Group-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
 <a href="https://dashboard.render.com/select-repo?type=web"><img src="https://img.shields.io/badge/Deploy%20To%20Render-000000?style=for-the-badge&logo=render&logoColor=white" /></a>
 
-🚀 CYBER NEXUS AI
+<div align="center">🚀 CYBER NEXUS AI
 
-WhatsApp Bot • Powerful Features • Easy Deployment
+NEXT-GENERATION WHATSAPP AUTOMATION
 
-Deploy your WhatsApp bot on free and supported hosting platforms.
+Powerful • Reliable • Customizable
 
----
+""GitHub" (https://img.shields.io/badge/GITHUB-CYBER%20NEXUS-black?style=for-the-badge&logo=github)" (https://github.com/cybernexus-ai/cyber-nexus-Ai)
 
-⚡ QUICK ACTIONS
+""Fork" (https://img.shields.io/badge/FORK-REPOSITORY-black?style=for-the-badge&logo=github)" (https://github.com/cybernexus-ai/cyber-nexus-Ai/fork)
+""Download" (https://img.shields.io/badge/DOWNLOAD-ZIP-28a745?style=for-the-badge&logo=github)" (https://github.com/cybernexus-ai/cyber-nexus-Ai/archive/refs/heads/main.zip)
 
-Action| Link
-Fork Repository| "🍴 FORK REPO" (https://github.com/cybernexus-ai/cyber-nexus-Ai/fork)
-Download ZIP| "🟢 DOWNLOAD" (https://github.com/cybernexus-ai/cyber-nexus-Ai/archive/refs/heads/main.zip)
-
----
+</div>---
 
 🌐 DEPLOYMENT OPTIONS
 
-Choose your preferred hosting platform.
+<div align="center">Choose Your Preferred Hosting Platform
 
-Platform| Deployment Button
-Heroku| "🟣 HEROKU" (https://dashboard.heroku.com/new)
-Railway| "⚫ RAILWAY" (https://railway.com/new)
-Render| "🔵 RENDER" (https://dashboard.render.com/)
-Koyeb (Docker)| "🟣 KOYEB" (https://app.koyeb.com/)
-CypherXHost| "CYPhERX" (#)
-JuneHosting| "JUNEHOST" (#)
+""Deploy to Heroku" (https://img.shields.io/badge/DEPLOY%20TO-HEROKU-7952B3?style=for-the-badge&logo=heroku&logoColor=white)" (https://dashboard.heroku.com/new)
+
+""Deploy to Railway" (https://img.shields.io/badge/DEPLOY%20TO-RAILWAY-black?style=for-the-badge&logo=railway&logoColor=white)" (https://railway.com/new)
+
+""Deploy to Render" (https://img.shields.io/badge/DEPLOY%20TO-RENDER-0096FF?style=for-the-badge&logo=render&logoColor=white)" (https://dashboard.render.com/)
+
+""Deploy to Koyeb" (https://img.shields.io/badge/DEPLOY%20TO-KOYEB-6554D1?style=for-the-badge)" (https://app.koyeb.com/)
+
+""CypherXHost" (https://img.shields.io/badge/HOSTING-CYPHERXHOST-0088FF?style=for-the-badge)" (#)
+
+""JuneHosting" (https://img.shields.io/badge/HOSTING-JUNEHOSTING-111111?style=for-the-badge)" (#)
+
+</div>---
+
+⚡ QUICK ACTIONS
+
+- 🍴 Fork Repository: Create your own copy of Cyber Nexus AI.
+- 📦 Download ZIP: Download the complete source code.
+- 💻 Customize: Add your own commands and features.
 
 ---
 
-📌 GETTING STARTED
+🛠️ BOT FEATURES
+
+- WhatsApp automation
+- Command management
+- Customizable settings
+- Expandable command system
+- Easy deployment structure
+
+---
+
+🚀 GETTING STARTED
 
 1. Fork this repository.
-2. Download or clone the repository.
-3. Configure the required environment variables.
-4. Select your preferred hosting platform.
-5. Deploy your application.
-6. Complete the WhatsApp pairing process if required.
+2. Download or clone the source code.
+3. Install the required dependencies.
+4. Configure your environment variables.
+5. Select a supported hosting platform.
+6. Deploy and configure your bot.
 
 ---
 
-⚙️ CONFIGURATION
+🔐 SECURITY NOTICE
 
-Add your required environment variables according to the project's configuration.
-
-Never share your private credentials, API keys or session information.
-
----
-
-💻 FEATURES
-
-- WhatsApp bot automation
-- Command-based interaction
-- Customizable bot settings
-- Easy deployment structure
-- Expandable command system
+- Keep your session credentials private.
+- Never publish API keys or private tokens.
+- Only use accounts and WhatsApp sessions you are authorized to manage.
 
 ---
 
-🛠️ SUPPORT & CONTRIBUTION
+🤝 CONTRIBUTIONS
 
-Contributions are welcome!
+Contributions, suggestions and improvements are welcome.
 
-Fork the repository, make improvements and submit a pull request.
+If you improve this project, feel free to submit a pull request.
 
-Developed and maintained by CYBER NEXUS.
+<div align="center">💙 POWERED BY CYBER NEXUS
 
-⭐ Don't forget to star this repository if you find it useful!
+BUILD • DEPLOY • AUTOMATE
 
----
+⭐ Star this repository and support the project.
 
-© 2026 CYBER NEXUS AI | All Rights Reserved.
-
+</div>
