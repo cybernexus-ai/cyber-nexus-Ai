@@ -13,7 +13,7 @@
 
 <a href="https://whatsapp.com/channel/0029Vb8k0kx9mrGjwW3ePq1l"><img src="https://img.shields.io/badge/Join%20WhatsApp%20Channel-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
 <a href="https://chat.whatsapp.com/CoJiNMCP2N8BFVOgrWt8xj"><img src="https://img.shields.io/badge/Join%20WhatsApp%20Group-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
-<a href="https://dashboard.render.com/select-repo?type=web"><img 
+<a href="https://dashboard.render.com/select-repo?type=web">
 
 
 <div align="center">
