@@ -93,7 +93,7 @@ Dedicated QR pairing interface — COMING SOON.
 
 ## 🛠️ INSTALLATION
 
-### 1. CLONE REPOSITORY
+### 1. CLONE REPOSITORY.
 
 ```bash
 git clone https://github.com/cybernexus-ai/cyber-nexus-Ai.git
